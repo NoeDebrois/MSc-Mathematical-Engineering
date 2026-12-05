@@ -1,7 +1,42 @@
-# MSc Mathematical Engineering - Quantitative Finance @ **Politecnico di Milano** 
+# MSc Mathematical Engineering, Quantitative Finance (Politecnico di Milano)
 
-Resources from my MSc in Mathematical Engineering, track Quantitative Finance, at Politecnico di Milano (2023/2024).
+Notes, code and projects from my MSc in Mathematical Engineering, track Quantitative Finance,
+at Politecnico di Milano (2023–2025), a double degree with CentraleSupélec.
 
 <p align="center">
-    <img src="./polimi.jpg" alt="drawing" width="800"/>
+    <img src="./polimi.jpg" alt="Politecnico di Milano" width="800"/>
 </p>
+
+What's in this repository: my own handwritten notes and summaries, exercise and lab code (R, MATLAB,
+Python, C++), and course projects. Lecture slides, official exam solutions and other teaching material
+belong to their authors and are not included, except slides I annotated myself.
+
+## Courses
+
+| Course | Content | Main tools |
+|:--|:--|:--|
+| [Algorithms and Parallel Computing](Courses/Algorithms%20and%20Parallel%20Computing%20(C++)) | OOP in C++, STL, smart pointers, MPI; exercises, labs and two graded assignments (power-iteration eigenvalue solvers, CNN layers from scratch) | C++, CMake, MPI |
+| [Artificial Neural Networks and Deep Learning](Courses/Artificial%20Neural%20Networks%20and%20Deep%20Learning) | Feed-forward networks, CNNs, transfer learning, segmentation, autoencoders and GANs; annotated notes | Python, TensorFlow/Keras |
+| [Machine Learning](Courses/Machine%20Learning) | Supervised learning, kernels, SVMs, learning theory, Markov decision processes (annotated notes) | — |
+| [Non Parametric Statistics](Courses/Non%20Parametric%20Statistics) | Permutation tests, bootstrap, depth measures, splines and GAMs, survival analysis, conformal prediction, robust statistics; exam answers | R |
+| [Insurance and Econometrics](Courses/Insurance%20and%20Econometrics) | Life and non-life insurance proofs, econometrics exercises, Solvency II SCR project | Python, Excel |
+| [Mathematical Finance II](Courses/Mathematical%20Finance%20II) | Local volatility model project | MATLAB |
+| [Model Identification & Data Analysis 1](Courses/Model%20Identification%20%26%20Data%20Analysis%201) | Stationary processes, spectral analysis, ARMA identification (handwritten notes) | — |
+| [Model Identification & Data Analysis 2](Courses/Model%20Identification%20%26%20Data%20Analysis%202) | State-space models, system identification | MATLAB, Simulink |
+| [Stochastic Differential Equations](Courses/Stochastic%20Differential%20Equation) | Stochastic processes, Itô calculus, proofs for the exam | — |
+| [Stochastic Dynamical Models](Courses/Stochastic%20Dynamical%20Models) | Exercise sessions, Lévy processes, cheat sheet | — |
+| [Reaction Diffusion Equations](Courses/Reaction%20Diffusion%20Equations) | Elliptic regularity, reaction–diffusion PDEs (notes) | — |
+| [Real and Functional Analysis](Courses/Real%20and%20Functional%20Analysis) | Measure theory and functional analysis (notes and proofs) | — |
+| [Communication & Argumentation](Courses/Communication%20%26%20Argumentation) | Course notes | — |
+
+## Related repositories
+
+- [Computational_Mathematics](https://github.com/NoeDebrois/Computational_Mathematics): Computational Finance course, with
+  a MATLAB pricing library (Carr–Madan, CONV/FFT, Monte Carlo, PDE/PIDE under Black–Scholes, Merton, Kou, VG and NIG),
+  Portfolio Management and Energy Commodities projects.
+- [Financial-Engineering](https://github.com/NoeDebrois/Financial-Engineering): CDS bootstrapping library and
+  financial engineering exercises.
+- [NPS-Project-2023-2024](https://github.com/NoeDebrois/NPS-Project-2023-2024): non-parametric study of climate
+  change (permutation tests, conformal prediction, extreme events).
+- [Deep-Learning-Projects-AY2024-2025](https://github.com/NoeDebrois/Deep-Learning-Projects-AY2024-2025): team
+  image-classification project for the deep learning course.
