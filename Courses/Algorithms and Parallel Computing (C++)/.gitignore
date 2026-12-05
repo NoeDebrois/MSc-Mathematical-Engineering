@@ -1,0 +1,20 @@
+# Build outputs (CLion / CMake)
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE
+.idea/
+.vscode/
+
+# Compiled binaries
+*.o
+*.out
+*.exe
+a.out
+
+# macOS
+.DS_Store
