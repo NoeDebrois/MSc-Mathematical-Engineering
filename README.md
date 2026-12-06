@@ -43,7 +43,8 @@ belong to their authors and are not included, except slides I annotated myself.
   regime switching), built on the side of my MSc thesis.
 - [Solvency-II-SCR-Project](https://github.com/NoeDebrois/Solvency-II-SCR-Project): Basic SCR of a unit-linked
   life policy under Solvency II (Python Monte Carlo and Excel), Insurance and Econometrics course project.
-- [NPS-Project-2023-2024](https://github.com/NoeDebrois/NPS-Project-2023-2024): non-parametric study of climate
-  change (permutation tests, conformal prediction, extreme events).
-- [Deep-Learning-Projects-AY2024-2025](https://github.com/NoeDebrois/Deep-Learning-Projects-AY2024-2025): team
-  image-classification project for the deep learning course.
+- [Climate-Change-Nonparametric-Statistics](https://github.com/NoeDebrois/Climate-Change-Nonparametric-Statistics):
+  non-parametric study of climate change on 1,315 weather stations (permutation tests, adjusted p-value maps,
+  conformal prediction, extreme events).
+- [Blood-Cell-Classification-CNN](https://github.com/NoeDebrois/Blood-Cell-Classification-CNN): blood cell image
+  classification with transfer learning and fine-tuning (MobileNetV3, InceptionResNetV2, EfficientNetV2), Grad-CAM.
