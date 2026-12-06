@@ -31,9 +31,11 @@ belong to their authors and are not included, except slides I annotated myself.
 
 ## Related repositories
 
-- [Computational_Mathematics](https://github.com/NoeDebrois/Computational_Mathematics): Computational Finance course, with
-  a MATLAB pricing library (Carr–Madan, CONV/FFT, Monte Carlo, PDE/PIDE under Black–Scholes, Merton, Kou, VG and NIG),
-  Portfolio Management and Energy Commodities projects.
+- [Computational_Mathematics](https://github.com/NoeDebrois/Computational_Mathematics): Computational Finance course
+  (lectures and MATLAB labs), with the Portfolio Management and Energy Commodities projects.
+- [Levy-Option-Pricing-Matlab](https://github.com/NoeDebrois/Levy-Option-Pricing-Matlab): MATLAB option pricing library
+  (Carr–Madan FFT, CONV, Monte Carlo, PDE/PIDE under Black–Scholes, Merton, Kou, VG and NIG), validated against closed
+  forms, built during the Computational Finance course.
 - [Financial-Engineering](https://github.com/NoeDebrois/Financial-Engineering): CDS bootstrapping library and
   financial engineering exercises.
 - [Credit-Derivatives-Statistical-Arbitrage](https://github.com/NoeDebrois/Credit-Derivatives-Statistical-Arbitrage): prototype
