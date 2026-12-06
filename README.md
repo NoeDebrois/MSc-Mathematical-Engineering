@@ -16,7 +16,7 @@ belong to their authors and are not included, except slides I annotated myself.
 | Course | Content | Main tools |
 |:--|:--|:--|
 | [Algorithms and Parallel Computing](Courses/Algorithms%20and%20Parallel%20Computing%20(C++)) | OOP in C++, STL, smart pointers, MPI; exercises, labs and two graded assignments (power-iteration eigenvalue solvers, CNN layers from scratch) | C++, CMake, MPI |
-| [Artificial Neural Networks and Deep Learning](Courses/Artificial%20Neural%20Networks%20and%20Deep%20Learning) | Feed-forward networks, CNNs, transfer learning, segmentation, autoencoders and GANs; annotated notes | Python, TensorFlow/Keras |
+| [Artificial Neural Networks and Deep Learning](Courses/Artificial%20Neural%20Networks%20and%20Deep%20Learning) | Feed-forward networks, CNNs, transfer learning, segmentation, autoencoders and GANs; annotated notes; two Kaggle homeworks in separate repositories | Python, TensorFlow/Keras |
 | [Machine Learning](Courses/Machine%20Learning) | Supervised learning, kernels, SVMs, learning theory, Markov decision processes (annotated notes) | — |
 | [Non Parametric Statistics](Courses/Non%20Parametric%20Statistics) | Permutation tests, bootstrap, depth measures, splines and GAMs, survival analysis, conformal prediction, robust statistics; exam answers | R |
 | [Insurance and Econometrics](Courses/Insurance%20and%20Econometrics) | Life and non-life insurance proofs, annotated econometrics exercises; the Solvency II project has [its own repository](https://github.com/NoeDebrois/Solvency-II-SCR-Project) | — |
@@ -47,4 +47,8 @@ belong to their authors and are not included, except slides I annotated myself.
   non-parametric study of climate change on 1,315 weather stations (permutation tests, adjusted p-value maps,
   conformal prediction, extreme events).
 - [Blood-Cell-Classification-CNN](https://github.com/NoeDebrois/Blood-Cell-Classification-CNN): blood cell image
-  classification with transfer learning and fine-tuning (MobileNetV3, InceptionResNetV2, EfficientNetV2), Grad-CAM.
+  classification with transfer learning and fine-tuning (MobileNetV3, InceptionResNetV2, EfficientNetV2), Grad-CAM;
+  homework 1 of the deep learning course (0.88 accuracy on the hidden Kaggle test set).
+- [Mars-Terrain-Segmentation](https://github.com/NoeDebrois/Mars-Terrain-Segmentation): semantic segmentation of Mars
+  terrain trained from scratch (U-Net with deep supervision, HRNet-OCR); homework 2 of the deep learning course
+  (0.688 mean IoU on the hidden Kaggle test set).
