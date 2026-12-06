@@ -36,8 +36,8 @@ belong to their authors and are not included, except slides I annotated myself.
 - [Levy-Option-Pricing-Matlab](https://github.com/NoeDebrois/Levy-Option-Pricing-Matlab): MATLAB option pricing library
   (Carr–Madan FFT, CONV, Monte Carlo, PDE/PIDE under Black–Scholes, Merton, Kou, VG and NIG), validated against closed
   forms, built during the Computational Finance course.
-- [Financial-Engineering](https://github.com/NoeDebrois/Financial-Engineering): CDS bootstrapping library and
-  financial engineering exercises.
+- [CDS-Bootstrap-Matlab](https://github.com/NoeDebrois/CDS-Bootstrap-Matlab): discount curve and CDS survival-curve
+  bootstrap (with and without accrual, Jarrow–Turnbull), Financial Engineering course.
 - [Credit-Derivatives-Statistical-Arbitrage](https://github.com/NoeDebrois/Credit-Derivatives-Statistical-Arbitrage): prototype
   of credit pairs trading (iTraxx Crossover vs iBoxx HY, iTraxx Main vs EURO STOXX 50: cointegration, Kalman filter,
   regime switching), built on the side of my MSc thesis.
