@@ -19,7 +19,7 @@ belong to their authors and are not included, except slides I annotated myself.
 | [Artificial Neural Networks and Deep Learning](Courses/Artificial%20Neural%20Networks%20and%20Deep%20Learning) | Feed-forward networks, CNNs, transfer learning, segmentation, autoencoders and GANs; annotated notes | Python, TensorFlow/Keras |
 | [Machine Learning](Courses/Machine%20Learning) | Supervised learning, kernels, SVMs, learning theory, Markov decision processes (annotated notes) | — |
 | [Non Parametric Statistics](Courses/Non%20Parametric%20Statistics) | Permutation tests, bootstrap, depth measures, splines and GAMs, survival analysis, conformal prediction, robust statistics; exam answers | R |
-| [Insurance and Econometrics](Courses/Insurance%20and%20Econometrics) | Life and non-life insurance proofs, econometrics exercises, Solvency II SCR project | Python, Excel |
+| [Insurance and Econometrics](Courses/Insurance%20and%20Econometrics) | Life and non-life insurance proofs, annotated econometrics exercises; the Solvency II project has [its own repository](https://github.com/NoeDebrois/Solvency-II-SCR-Project) | — |
 | [Mathematical Finance II](Courses/Mathematical%20Finance%20II) | Local volatility model project | MATLAB |
 | [Model Identification & Data Analysis 1](Courses/Model%20Identification%20%26%20Data%20Analysis%201) | Stationary processes, spectral analysis, ARMA identification (handwritten notes) | — |
 | [Model Identification & Data Analysis 2](Courses/Model%20Identification%20%26%20Data%20Analysis%202) | State-space models, system identification | MATLAB, Simulink |
@@ -36,6 +36,8 @@ belong to their authors and are not included, except slides I annotated myself.
   Portfolio Management and Energy Commodities projects.
 - [Financial-Engineering](https://github.com/NoeDebrois/Financial-Engineering): CDS bootstrapping library and
   financial engineering exercises.
+- [Solvency-II-SCR-Project](https://github.com/NoeDebrois/Solvency-II-SCR-Project): Basic SCR of a unit-linked
+  life policy under Solvency II (Python Monte Carlo and Excel), Insurance and Econometrics course project.
 - [NPS-Project-2023-2024](https://github.com/NoeDebrois/NPS-Project-2023-2024): non-parametric study of climate
   change (permutation tests, conformal prediction, extreme events).
 - [Deep-Learning-Projects-AY2024-2025](https://github.com/NoeDebrois/Deep-Learning-Projects-AY2024-2025): team
