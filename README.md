@@ -36,6 +36,9 @@ belong to their authors and are not included, except slides I annotated myself.
   Portfolio Management and Energy Commodities projects.
 - [Financial-Engineering](https://github.com/NoeDebrois/Financial-Engineering): CDS bootstrapping library and
   financial engineering exercises.
+- [Credit-Derivatives-Statistical-Arbitrage](https://github.com/NoeDebrois/Credit-Derivatives-Statistical-Arbitrage): prototype
+  of credit pairs trading (iTraxx Crossover vs iBoxx HY, iTraxx Main vs EURO STOXX 50: cointegration, Kalman filter,
+  regime switching), built on the side of my MSc thesis.
 - [Solvency-II-SCR-Project](https://github.com/NoeDebrois/Solvency-II-SCR-Project): Basic SCR of a unit-linked
   life policy under Solvency II (Python Monte Carlo and Excel), Insurance and Econometrics course project.
 - [NPS-Project-2023-2024](https://github.com/NoeDebrois/NPS-Project-2023-2024): non-parametric study of climate
